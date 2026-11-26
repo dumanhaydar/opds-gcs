@@ -1,0 +1,4 @@
+/opds-gcs
+/dist/
+*.env
+.env*
